@@ -111,7 +111,7 @@ def pathLength(fImageIn):
     for i in range(len(lines)):
         lines[i] = set(lines[i])
 
-    # Compute longest segment
+    # Compute longest line
     maxLength = 0
     for segment in lines:
         segmentLength = 1
